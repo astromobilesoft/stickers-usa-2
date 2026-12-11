@@ -1,0 +1,20 @@
+{
+  "android_play_store_link": "https://play.google.com/store/apps/details?id=com.astromobile.stickers.usa",
+  "ios_app_store_link": "",
+  "sticker_packs": [
+      {
+         "identifier":"sonido3",
+         "name":"Sonido 3",
+         "animated_sticker_pack":false,
+         "sound_sticker_pack":true,         
+         "stickers":"4"
+      },  
+      {
+         "identifier":"sonido5",
+         "name":"Sonido 5",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"4"
+      }
+  ]
+}
