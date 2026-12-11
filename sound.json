@@ -3,18 +3,11 @@
   "ios_app_store_link": "",
   "sticker_packs": [
       {
-         "identifier":"sonido3",
-         "name":"Sonido 3",
-         "animated_sticker_pack":false,
-         "sound_sticker_pack":true,         
-         "stickers":"4"
-      },  
-      {
-         "identifier":"sonido5",
-         "name":"Sonido 5",
+         "identifier":"sound1",
+         "name":"Sound 1",
          "animated_sticker_pack":true,
          "sound_sticker_pack":true,         
-         "stickers":"4"
+         "stickers":"5"
       }
   ]
 }
