@@ -8,6 +8,13 @@
          "animated_sticker_pack":true,
          "sound_sticker_pack":true,         
          "stickers":"5"
-      }
+      },
+      {
+         "identifier":"sound2",
+         "name":"Sound 2",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"4"
+      }      
   ]
 }
