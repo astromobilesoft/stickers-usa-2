@@ -15,6 +15,13 @@
          "animated_sticker_pack":true,
          "sound_sticker_pack":true,         
          "stickers":"4"
+      },
+      {
+         "identifier":"sound3",
+         "name":"Sound 3",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"6"
       }      
   ]
 }
