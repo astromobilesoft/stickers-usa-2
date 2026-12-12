@@ -3,6 +3,20 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"sound1",
+         "name":"Sound 1",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"5"
+      },
+      {
+         "identifier":"sound2",
+         "name":"Sound 2",
+         "animated_sticker_pack":true,
+         "sound_sticker_pack":true,         
+         "stickers":"4"
+      },      
+      {
          "identifier":"thanksgiving",
          "name":"Happy Thanksgiving (1)",
          "animated_sticker_pack":false,
